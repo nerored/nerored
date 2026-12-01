@@ -26,10 +26,10 @@
   <path d="M464 42V304" stroke="#1E293B" stroke-width="1"/>
   <text x="32" y="45" class="eyebrow">PROFILE / NERORED</text>
   <g transform="translate(32 78)">
-    <text x="0" y="0" class="value">31</text><text x="0" y="30" class="label">PUBLIC REPOS</text>
+    <text x="0" y="0" class="value">32</text><text x="0" y="30" class="label">PUBLIC REPOS</text>
     <text x="224" y="0" class="value">22</text><text x="224" y="30" class="label">FOLLOWERS</text>
     <text x="0" y="104" class="value">1</text><text x="0" y="134" class="label">OWNED STARS</text>
-    <text x="224" y="104" class="value">241</text><text x="224" y="134" class="label">CONTRIBUTIONS / 365D</text>
+    <text x="224" y="104" class="value">243</text><text x="224" y="134" class="label">CONTRIBUTIONS / 365D</text>
   </g>
   <g aria-label="Contribution activity chart">
     <text x="506" y="45" class="heading">ACTIVITY / LAST 12 MONTHS</text>
