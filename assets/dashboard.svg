@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub profile metrics and contribution activity</title>
+  <desc id="desc">Public repositories, followers, owned repository stars, and contributions over the last twelve calendar months for nerored.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1220"/><stop offset="1" stop-color="#0F172A"/></linearGradient>
+    <linearGradient id="cyan" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#0891B2"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+    <linearGradient id="magenta" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#DB2777"/><stop offset="1" stop-color="#F472B6"/></linearGradient>
+    <linearGradient id="lime" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#65A30D"/><stop offset="1" stop-color="#A3E635"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1E293B" stroke-width="1" opacity="0.48"/></pattern>
+    <style>
+      text{font-family:"JetBrains Mono","SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace}
+      .eyebrow{font-size:16px;letter-spacing:3px;fill:#22D3EE;font-weight:700}
+      .value{font-size:52px;letter-spacing:-2px;fill:#E5E7EB;font-weight:700}
+      .label{font-size:15px;letter-spacing:2px;fill:#94A3B8;font-weight:700}
+      .heading{font-size:18px;letter-spacing:3px;fill:#E5E7EB;font-weight:700}
+      .month{font-size:14px;letter-spacing:1px;fill:#94A3B8;font-weight:700}
+      .footer{font-size:14px;letter-spacing:2px;fill:#94A3B8}
+      @media (prefers-reduced-motion: reduce){.live{animation:none!important}}
+      .live{animation:breathe 3.5s ease-in-out infinite}
+      @keyframes breathe{0%,100%{opacity:.45}50%{opacity:1}}
+    </style>
+  </defs>
+  <rect width="1280" height="380" rx="8" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1278" height="378" rx="8" fill="url(#grid)" stroke="#1E293B" stroke-width="2"/>
+  <path d="M464 42V304" stroke="#1E293B" stroke-width="1"/>
+  <text x="32" y="45" class="eyebrow">PROFILE / NERORED</text>
+  <g transform="translate(32 78)">
+    <text x="0" y="0" class="value">31</text><text x="0" y="30" class="label">PUBLIC REPOS</text>
+    <text x="224" y="0" class="value">22</text><text x="224" y="30" class="label">FOLLOWERS</text>
+    <text x="0" y="104" class="value">1</text><text x="0" y="134" class="label">OWNED STARS</text>
+    <text x="224" y="104" class="value">241</text><text x="224" y="134" class="label">CONTRIBUTIONS / 365D</text>
+  </g>
+  <g aria-label="Contribution activity chart">
+    <text x="506" y="45" class="heading">ACTIVITY / LAST 12 MONTHS</text>
+    <path d="M506 250H1178" stroke="#94A3B8" stroke-width="1" opacity="0.34"/>
+    <rect x="506" y="240" width="46" height="10" rx="23" fill="url(#cyan)" opacity="0.94"/>
+    <text x="529" y="280" text-anchor="middle" class="month">JAN</text>
+    <rect x="562" y="240" width="46" height="10" rx="23" fill="url(#magenta)" opacity="0.94"/>
+    <text x="585" y="280" text-anchor="middle" class="month">FEB</text>
+    <rect x="618" y="240" width="46" height="10" rx="23" fill="url(#lime)" opacity="0.94"/>
+    <text x="641" y="280" text-anchor="middle" class="month">MAR</text>
+    <rect x="674" y="240" width="46" height="10" rx="23" fill="url(#cyan)" opacity="0.94"/>
+    <text x="697" y="280" text-anchor="middle" class="month">APR</text>
+    <rect x="730" y="240" width="46" height="10" rx="23" fill="url(#magenta)" opacity="0.94"/>
+    <text x="753" y="280" text-anchor="middle" class="month">MAY</text>
+    <rect x="786" y="240" width="46" height="10" rx="23" fill="url(#lime)" opacity="0.94"/>
+    <text x="809" y="280" text-anchor="middle" class="month">JUN</text>
+    <rect x="842" y="240" width="46" height="10" rx="23" fill="url(#cyan)" opacity="0.94"/>
+    <text x="865" y="280" text-anchor="middle" class="month">JUL</text>
+    <rect x="898" y="240" width="46" height="10" rx="23" fill="url(#magenta)" opacity="0.94"/>
+    <text x="921" y="280" text-anchor="middle" class="month">AUG</text>
+    <rect x="954" y="80" width="46" height="170" rx="23" fill="url(#lime)" opacity="0.94"/>
+    <text x="977" y="280" text-anchor="middle" class="month">SEP</text>
+    <rect x="1010" y="169" width="46" height="81" rx="23" fill="url(#cyan)" opacity="0.94"/>
+    <text x="1033" y="280" text-anchor="middle" class="month">OCT</text>
+    <rect x="1066" y="91" width="46" height="159" rx="23" fill="url(#magenta)" opacity="0.94"/>
+    <text x="1089" y="280" text-anchor="middle" class="month">NOV</text>
+    <rect x="1122" y="240" width="46" height="10" rx="23" fill="url(#lime)" opacity="0.94"/>
+    <text x="1145" y="280" text-anchor="middle" class="month">DEC</text>
+  </g>
+  <path d="M32 320H1248" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="33" cy="348" r="5" fill="#A3E635" class="live"/>
+  <text x="48" y="353" class="footer">SYNCED 2026-12-01 · VIA GITHUB ACTIONS</text>
+</svg>
