@@ -30,4 +30,10 @@
 
 <img src="assets/dashboard.svg" width="100%" alt="GitHub 近 12 个自然月的逐月贡献次数，当月统计至图中日期">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nerored/nerored/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nerored/nerored/output/github-snake.svg" />
+  <img alt="贪吃蛇沿着 GitHub 每日贡献格子移动的动画" src="https://raw.githubusercontent.com/nerored/nerored/output/github-snake.svg" width="100%" />
+</picture>
+
 [nero_stellar@icloud.com](mailto:nero_stellar@icloud.com)　·　[全部公开仓库](https://github.com/nerored?tab=repositories)
