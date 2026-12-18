@@ -1,68 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 232" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" fill="#192e33">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 224" role="img" aria-labelledby="title desc" font-family="Consolas, 'Liberation Mono', monospace" font-size="25" text-anchor="middle" fill="#aab8c8">
   <title id="title">Monthly GitHub contributions through 2026-12-18</title>
   <desc id="desc">2026-01: 0, 2026-02: 0, 2026-03: 0, 2026-04: 2, 2026-05: 3, 2026-06: 2, 2026-07: 2, 2026-08: 0, 2026-09: 96, 2026-10: 46, 2026-11: 90, 2026-12: 2</desc>
-  <rect width="960" height="232" fill="#f6f3ea"/>
-  <text x="32" y="40" text-anchor="start" font-weight="bold">Monthly contributions</text>
-  <text x="928" y="40" text-anchor="end">2026-01 — 2026-12-18</text>
-  <path d="M32 180H928" stroke="#89918d"/>
-  <g transform="translate(62 180)" fill="#192e33">
-    <text y="-10" font-weight="bold">0</text>
-    <rect x="-20" y="0" width="40" height="0"/>
-    <text y="32">01</text>
+  <rect width="960" height="224" rx="16" fill="#090d12"/>
+  <text x="36" y="42" text-anchor="start" fill="#e5edf6">monthly contributions</text>
+  <text x="924" y="42" text-anchor="end">2026-01 → 2026-12-18</text>
+  <path d="M51 94H909M51 127H909M51 160H909" stroke="#2b3743" stroke-dasharray="3 6"/>
+  <polyline points="51,160 129,160 207,160 285,159 363,158 441,159 519,159 597,160 675,94 753,128 831,98 909,159" fill="none" stroke="#61f5c3" stroke-width="3" stroke-linejoin="round"/>
+  <g transform="translate(51 0)">
+    <text y="144" fill="#e5edf6">0</text>
+    <circle cy="160" r="5" stroke="#61f5c3" stroke-width="3" fill="#090d12"/>
+    <text y="200">01</text>
   </g>
-  <g transform="translate(138 180)" fill="#192e33">
-    <text y="-10" font-weight="bold">0</text>
-    <rect x="-20" y="0" width="40" height="0"/>
-    <text y="32">02</text>
+  <g transform="translate(129 0)">
+    <text y="144" fill="#e5edf6">0</text>
+    <circle cy="160" r="5" stroke="#61f5c3" stroke-width="3" fill="#090d12"/>
+    <text y="200">02</text>
   </g>
-  <g transform="translate(214 180)" fill="#192e33">
-    <text y="-10" font-weight="bold">0</text>
-    <rect x="-20" y="0" width="40" height="0"/>
-    <text y="32">03</text>
+  <g transform="translate(207 0)">
+    <text y="144" fill="#e5edf6">0</text>
+    <circle cy="160" r="5" stroke="#61f5c3" stroke-width="3" fill="#090d12"/>
+    <text y="200">03</text>
   </g>
-  <g transform="translate(290 180)" fill="#192e33">
-    <text y="-12" font-weight="bold">2</text>
-    <rect x="-20" y="-2" width="40" height="2"/>
-    <text y="32">04</text>
+  <g transform="translate(285 0)">
+    <text y="143" fill="#e5edf6">2</text>
+    <circle cy="159" r="5" stroke="#61f5c3" stroke-width="3" fill="#090d12"/>
+    <text y="200">04</text>
   </g>
-  <g transform="translate(366 180)" fill="#192e33">
-    <text y="-13" font-weight="bold">3</text>
-    <rect x="-20" y="-3" width="40" height="3"/>
-    <text y="32">05</text>
+  <g transform="translate(363 0)">
+    <text y="142" fill="#e5edf6">3</text>
+    <circle cy="158" r="5" stroke="#61f5c3" stroke-width="3" fill="#090d12"/>
+    <text y="200">05</text>
   </g>
-  <g transform="translate(442 180)" fill="#192e33">
-    <text y="-12" font-weight="bold">2</text>
-    <rect x="-20" y="-2" width="40" height="2"/>
-    <text y="32">06</text>
+  <g transform="translate(441 0)">
+    <text y="143" fill="#e5edf6">2</text>
+    <circle cy="159" r="5" stroke="#61f5c3" stroke-width="3" fill="#090d12"/>
+    <text y="200">06</text>
   </g>
-  <g transform="translate(518 180)" fill="#192e33">
-    <text y="-12" font-weight="bold">2</text>
-    <rect x="-20" y="-2" width="40" height="2"/>
-    <text y="32">07</text>
+  <g transform="translate(519 0)">
+    <text y="143" fill="#e5edf6">2</text>
+    <circle cy="159" r="5" stroke="#61f5c3" stroke-width="3" fill="#090d12"/>
+    <text y="200">07</text>
   </g>
-  <g transform="translate(594 180)" fill="#192e33">
-    <text y="-10" font-weight="bold">0</text>
-    <rect x="-20" y="0" width="40" height="0"/>
-    <text y="32">08</text>
+  <g transform="translate(597 0)">
+    <text y="144" fill="#e5edf6">0</text>
+    <circle cy="160" r="5" stroke="#61f5c3" stroke-width="3" fill="#090d12"/>
+    <text y="200">08</text>
   </g>
-  <g transform="translate(670 180)" fill="#192e33">
-    <text y="-102" font-weight="bold">96</text>
-    <rect x="-20" y="-92" width="40" height="92"/>
-    <text y="32">09</text>
+  <g transform="translate(675 0)">
+    <text y="78" fill="#e5edf6">96</text>
+    <circle cy="94" r="5" stroke="#61f5c3" stroke-width="3" fill="#090d12"/>
+    <text y="200">09</text>
   </g>
-  <g transform="translate(746 180)" fill="#192e33">
-    <text y="-54" font-weight="bold">46</text>
-    <rect x="-20" y="-44" width="40" height="44"/>
-    <text y="32">10</text>
+  <g transform="translate(753 0)">
+    <text y="112" fill="#e5edf6">46</text>
+    <circle cy="128" r="5" stroke="#61f5c3" stroke-width="3" fill="#090d12"/>
+    <text y="200">10</text>
   </g>
-  <g transform="translate(822 180)" fill="#192e33">
-    <text y="-96" font-weight="bold">90</text>
-    <rect x="-20" y="-86" width="40" height="86"/>
-    <text y="32">11</text>
+  <g transform="translate(831 0)">
+    <text y="82" fill="#e5edf6">90</text>
+    <circle cy="98" r="5" stroke="#61f5c3" stroke-width="3" fill="#090d12"/>
+    <text y="200">11</text>
   </g>
-  <g transform="translate(898 180)" fill="#ba391c">
-    <text y="-12" font-weight="bold">2</text>
-    <rect x="-20" y="-2" width="40" height="2"/>
-    <text y="32">12</text>
+  <g transform="translate(909 0)">
+    <text y="143" fill="#61f5c3">2</text>
+    <circle cy="159" r="5" stroke="#61f5c3" stroke-width="3" fill="#61f5c3"/>
+    <text y="200">12</text>
   </g>
 </svg>

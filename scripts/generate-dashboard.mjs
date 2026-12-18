@@ -44,24 +44,30 @@ const months = Array.from({ length: 12 }, (_, index) => {
 });
 
 const peak = Math.max(1, ...months.map(({ total }) => total));
-const bars = months.map(({ key, total }, index) => {
-  const height = Math.round(92 * total / peak);
-  const color = index === months.length - 1 ? "#ba391c" : "#192e33";
-  return `  <g transform="translate(${62 + index * 76} 180)" fill="${color}">
-    <text y="${-height - 10}" font-weight="bold">${total}</text>
-    <rect x="-20" y="${-height}" width="40" height="${height}"/>
-    <text y="32">${key.slice(5)}</text>
+const points = months.map(({ total }, index) => ({
+  x: 51 + index * 78,
+  y: 160 - Math.round(66 * total / peak),
+}));
+const trace = points.map(({ x, y }) => `${x},${y}`).join(" ");
+const labels = months.map(({ key, total }, index) => {
+  const { x, y } = points[index];
+  const current = index === months.length - 1;
+  return `  <g transform="translate(${x} 0)">
+    <text y="${y - 16}" fill="${current ? "#61f5c3" : "#e5edf6"}">${total}</text>
+    <circle cy="${y}" r="5" stroke="#61f5c3" stroke-width="3" fill="${current ? "#61f5c3" : "#090d12"}"/>
+    <text y="200">${key.slice(5)}</text>
   </g>`;
 }).join("\n");
 
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 232" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" fill="#192e33">
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 224" role="img" aria-labelledby="title desc" font-family="Consolas, 'Liberation Mono', monospace" font-size="25" text-anchor="middle" fill="#aab8c8">
   <title id="title">Monthly GitHub contributions through ${synced}</title>
   <desc id="desc">${months.map(({ key, total }) => `${key}: ${total}`).join(", ")}</desc>
-  <rect width="960" height="232" fill="#f6f3ea"/>
-  <text x="32" y="40" text-anchor="start" font-weight="bold">Monthly contributions</text>
-  <text x="928" y="40" text-anchor="end">${months[0].key} — ${synced}</text>
-  <path d="M32 180H928" stroke="#89918d"/>
-${bars}
+  <rect width="960" height="224" rx="16" fill="#090d12"/>
+  <text x="36" y="42" text-anchor="start" fill="#e5edf6">monthly contributions</text>
+  <text x="924" y="42" text-anchor="end">${months[0].key} → ${synced}</text>
+  <path d="M51 94H909M51 127H909M51 160H909" stroke="#2b3743" stroke-dasharray="3 6"/>
+  <polyline points="${trace}" fill="none" stroke="#61f5c3" stroke-width="3" stroke-linejoin="round"/>
+${labels}
 </svg>
 `;
 
