@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 224" role="img" aria-labelledby="title desc" font-family="Consolas, 'Liberation Mono', monospace" font-size="25" text-anchor="middle" fill="#aab8c8">
-  <title id="title">Monthly GitHub contributions through 2026-12-25</title>
-  <desc id="desc">2026-01: 0, 2026-02: 0, 2026-03: 0, 2026-04: 2, 2026-05: 3, 2026-06: 2, 2026-07: 2, 2026-08: 0, 2026-09: 96, 2026-10: 46, 2026-11: 90, 2026-12: 49</desc>
+  <title id="title">Monthly GitHub contributions through 2026-12-26</title>
+  <desc id="desc">2026-01: 0, 2026-02: 0, 2026-03: 0, 2026-04: 2, 2026-05: 3, 2026-06: 2, 2026-07: 2, 2026-08: 0, 2026-09: 96, 2026-10: 46, 2026-11: 90, 2026-12: 51</desc>
   <rect width="960" height="224" rx="16" fill="#090d12"/>
   <text x="36" y="42" text-anchor="start" fill="#e5edf6">monthly contributions</text>
-  <text x="924" y="42" text-anchor="end">2026-01 → 2026-12-25</text>
+  <text x="924" y="42" text-anchor="end">2026-01 → 2026-12-26</text>
   <path d="M51 94H909M51 127H909M51 160H909" stroke="#2b3743" stroke-dasharray="3 6"/>
-  <polyline points="51,160 129,160 207,160 285,159 363,158 441,159 519,159 597,160 675,94 753,128 831,98 909,126" fill="none" stroke="#61f5c3" stroke-width="3" stroke-linejoin="round"/>
+  <polyline points="51,160 129,160 207,160 285,159 363,158 441,159 519,159 597,160 675,94 753,128 831,98 909,125" fill="none" stroke="#61f5c3" stroke-width="3" stroke-linejoin="round"/>
   <g transform="translate(51 0)">
     <text y="144" fill="#e5edf6">0</text>
     <circle cy="160" r="5" stroke="#61f5c3" stroke-width="3" fill="#090d12"/>
@@ -62,8 +62,8 @@
     <text y="200">11</text>
   </g>
   <g transform="translate(909 0)">
-    <text y="110" fill="#61f5c3">49</text>
-    <circle cy="126" r="5" stroke="#61f5c3" stroke-width="3" fill="#61f5c3"/>
+    <text y="109" fill="#61f5c3">51</text>
+    <circle cy="125" r="5" stroke="#61f5c3" stroke-width="3" fill="#61f5c3"/>
     <text y="200">12</text>
   </g>
 </svg>
