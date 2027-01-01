@@ -1,69 +1,69 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 224" role="img" aria-labelledby="title desc" font-family="Consolas, 'Liberation Mono', monospace" font-size="25" text-anchor="middle" fill="#aab8c8">
-  <title id="title">Monthly GitHub contributions through 2026-12-31</title>
-  <desc id="desc">2026-01: 0, 2026-02: 0, 2026-03: 0, 2026-04: 2, 2026-05: 3, 2026-06: 2, 2026-07: 2, 2026-08: 0, 2026-09: 96, 2026-10: 46, 2026-11: 164, 2026-12: 115</desc>
+  <title id="title">Monthly GitHub contributions through 2027-01-01</title>
+  <desc id="desc">2026-02: 0, 2026-03: 0, 2026-04: 2, 2026-05: 3, 2026-06: 2, 2026-07: 2, 2026-08: 0, 2026-09: 96, 2026-10: 46, 2026-11: 164, 2026-12: 115, 2027-01: 0</desc>
   <rect width="960" height="224" rx="16" fill="#090d12"/>
   <text x="36" y="42" text-anchor="start" fill="#e5edf6">monthly contributions</text>
-  <text x="924" y="42" text-anchor="end">2026-01 → 2026-12-31</text>
+  <text x="924" y="42" text-anchor="end">2026-02 → 2027-01-01</text>
   <path d="M51 94H909M51 127H909M51 160H909" stroke="#2b3743" stroke-dasharray="3 6"/>
-  <polyline points="51,160 129,160 207,160 285,159 363,159 441,159 519,159 597,160 675,121 753,141 831,94 909,114" fill="none" stroke="#61f5c3" stroke-width="3" stroke-linejoin="round"/>
+  <polyline points="51,160 129,160 207,159 285,159 363,159 441,159 519,160 597,121 675,141 753,94 831,114 909,160" fill="none" stroke="#61f5c3" stroke-width="3" stroke-linejoin="round"/>
   <g transform="translate(51 0)">
-    <text y="144" fill="#e5edf6">0</text>
-    <circle cy="160" r="5" stroke="#61f5c3" stroke-width="3" fill="#090d12"/>
-    <text y="200">01</text>
-  </g>
-  <g transform="translate(129 0)">
     <text y="144" fill="#e5edf6">0</text>
     <circle cy="160" r="5" stroke="#61f5c3" stroke-width="3" fill="#090d12"/>
     <text y="200">02</text>
   </g>
-  <g transform="translate(207 0)">
+  <g transform="translate(129 0)">
     <text y="144" fill="#e5edf6">0</text>
     <circle cy="160" r="5" stroke="#61f5c3" stroke-width="3" fill="#090d12"/>
     <text y="200">03</text>
   </g>
-  <g transform="translate(285 0)">
+  <g transform="translate(207 0)">
     <text y="143" fill="#e5edf6">2</text>
     <circle cy="159" r="5" stroke="#61f5c3" stroke-width="3" fill="#090d12"/>
     <text y="200">04</text>
   </g>
-  <g transform="translate(363 0)">
+  <g transform="translate(285 0)">
     <text y="143" fill="#e5edf6">3</text>
     <circle cy="159" r="5" stroke="#61f5c3" stroke-width="3" fill="#090d12"/>
     <text y="200">05</text>
   </g>
-  <g transform="translate(441 0)">
+  <g transform="translate(363 0)">
     <text y="143" fill="#e5edf6">2</text>
     <circle cy="159" r="5" stroke="#61f5c3" stroke-width="3" fill="#090d12"/>
     <text y="200">06</text>
   </g>
-  <g transform="translate(519 0)">
+  <g transform="translate(441 0)">
     <text y="143" fill="#e5edf6">2</text>
     <circle cy="159" r="5" stroke="#61f5c3" stroke-width="3" fill="#090d12"/>
     <text y="200">07</text>
   </g>
-  <g transform="translate(597 0)">
+  <g transform="translate(519 0)">
     <text y="144" fill="#e5edf6">0</text>
     <circle cy="160" r="5" stroke="#61f5c3" stroke-width="3" fill="#090d12"/>
     <text y="200">08</text>
   </g>
-  <g transform="translate(675 0)">
+  <g transform="translate(597 0)">
     <text y="105" fill="#e5edf6">96</text>
     <circle cy="121" r="5" stroke="#61f5c3" stroke-width="3" fill="#090d12"/>
     <text y="200">09</text>
   </g>
-  <g transform="translate(753 0)">
+  <g transform="translate(675 0)">
     <text y="125" fill="#e5edf6">46</text>
     <circle cy="141" r="5" stroke="#61f5c3" stroke-width="3" fill="#090d12"/>
     <text y="200">10</text>
   </g>
-  <g transform="translate(831 0)">
+  <g transform="translate(753 0)">
     <text y="78" fill="#e5edf6">164</text>
     <circle cy="94" r="5" stroke="#61f5c3" stroke-width="3" fill="#090d12"/>
     <text y="200">11</text>
   </g>
-  <g transform="translate(909 0)">
-    <text y="98" fill="#61f5c3">115</text>
-    <circle cy="114" r="5" stroke="#61f5c3" stroke-width="3" fill="#61f5c3"/>
+  <g transform="translate(831 0)">
+    <text y="98" fill="#e5edf6">115</text>
+    <circle cy="114" r="5" stroke="#61f5c3" stroke-width="3" fill="#090d12"/>
     <text y="200">12</text>
+  </g>
+  <g transform="translate(909 0)">
+    <text y="144" fill="#61f5c3">0</text>
+    <circle cy="160" r="5" stroke="#61f5c3" stroke-width="3" fill="#61f5c3"/>
+    <text y="200">01</text>
   </g>
 </svg>
